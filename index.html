@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#09090b">
+ <meta name="description" content="ANCHOR — a custom question and answer space powered by Writer.">
+ <meta property="og:type" content="website">
+ <meta property="og:title" content="ANCHOR — Writer">
+ <meta property="og:description" content="ANCHOR — a custom question and answer space powered by Writer.">
+ <meta property="og:url" content="https://echoshare83.github.io/ANCHOR/">
+ <meta property="og:image" content="https://echoshare83.github.io/ANCHOR/assets/Linkbanner.gif">
+ <meta property="og:image:secure_url" content="https://echoshare83.github.io/ANCHOR/assets/Linkbanner.gif">
+ <meta property="og:image:type" content="image/gif">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="ANCHOR — Writer">
+ <meta name="twitter:description" content="A custom question and answer space powered by Writer.">
+ <meta name="twitter:image" content="https://echoshare83.github.io/ANCHOR/assets/Linkbanner.gif">
+ <title>ANCHOR — Writer</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="styles/colors.css">
+ <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+ <div class="ambient ambient-red"></div>
+ <div class="ambient ambient-blue"></div>
+ <div class="grain"></div>
+
+ <main class="site">
+ <header class="topbar">
+ <a class="brand" href="./" aria-label="ANCHOR home">
+ <span class="brand-emblem"><img src="assets/anchor-logo.png" alt=""></span>
+ <span class="brand-word">ANCHOR<span class="brand-period">.</span></span>
+ </a>
+ <div class="topbar-right">
+ <span class="status-dot"></span><span class="status-label">WRITER IS READY</span>
+ <button class="about-button" id="about-button" type="button">About</button>
+ </div>
+ </header>
+
+ <section class="hero" id="hero">
+ <div class="hero-symbol"><img src="assets/anchor-logo.png" alt="ANCHOR emblem"></div>
+ <div class="hero-overline"><span></span> A PLACE WHERE DOCS ARE STORED. <span></span></div>
+ <h1>Explore <em>anything.</em></h1>
+ <p class="hero-subtitle">Ask Writer. Find an answer. Stay anchored.</p>
+ </section>
+
+ <section class="workspace" aria-label="ANCHOR chat">
+ <div class="conversation" id="conversation" aria-live="polite">
+ <div class="welcome-card" id="welcome-card">
+ <div class="welcome-card-icon">✦</div>
+ <div>
+ <strong>Welcome to ANCHOR</strong>
+ <p>Choose a question below or type one in the box. Writer answers from the approved library.</p>
+ </div>
+ </div>
+ </div>
+
+ <div class="thinking" id="thinking" hidden>
+ <span class="thinking-brain" aria-hidden="true">♧</span>
+ <span class="thinking-copy">Looking for the message...</span>
+ <span class="thinking-loader"><i></i><i></i><i></i></span>
+ </div>
+
+ <form class="composer" id="chat-form">
+ <label class="sr-only" for="message-input">Message Writer</label>
+ <textarea id="message-input" rows="1" maxlength="500" placeholder="Ask me anything privately..." autocomplete="off"></textarea>
+ <div class="composer-footer">
+ <span class="composer-tip"><kbd>ENTER</kbd> to send <span class="tip-divider">·</span> <kbd>SHIFT + ENTER</kbd> for a new line</span>
+ <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg>
+ </button>
+ </div>
+ </form>
+
+ <section class="weekly" aria-labelledby="weekly-title">
+ <div class="weekly-topline">
+ <div>
+ <div class="section-kicker"><span class="kicker-star">✦</span> THE COMMUNITY BOARD</div>
+ <h2 id="weekly-title">Questions this week</h2>
+ <p class="weekly-description">Pick one to send it straight to Writer.</p>
+ </div>
+ <div class="weekly-count"><span id="question-count">0</span><small>QUESTIONS</small></div>
+ </div>
+ <div class="question-list" id="question-list"></div>
+ <div class="weekly-foot"><span class="tiny-spark">✧</span> Updated by ANCHOR's admins</div>
+ </section>
+
+ <footer class="footer">
+ <span class="footer-brand">⚓ ANCHOR</span>
+ <span>WRITER · CUSTOM ANSWERS ONLY</span>
+ </footer>
+ </section>
+ </main>
+
+ <dialog class="about-dialog" id="about-dialog">
+ <button class="dialog-close" id="dialog-close" aria-label="Close">×</button>
+ <div class="dialog-emblem"><img src="assets/anchor-logo.png" alt=""></div>
+ <div class="section-kicker">ABOUT THE EXPERIENCE</div>
+ <h2>Meet Writer.</h2>
+ <p>Writer is ANCHOR's custom assistant. It looks up approved questions and displays the answers written by the ANCHOR team. It does not invent answers to custom questions.</p>
+ <p class="dialog-note">Have a question? Choose one from the community board below the chat.</p>
+ </dialog>
+
+ <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

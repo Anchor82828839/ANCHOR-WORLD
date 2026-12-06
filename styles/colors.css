@@ -1,0 +1,20 @@
+:root {
+  /* THEME CONTROL — edit these values to recolor the whole website. */
+  --bg: #08090c;
+  --surface: rgba(17, 19, 24, .82);
+  --surface-strong: #15171d;
+  --surface-soft: rgba(255,255,255,.035);
+  --line: rgba(255,255,255,.085);
+  --line-bright: rgba(255,255,255,.14);
+  --text: #f5f3f0;
+  --muted: #9a9ba4;
+  --quiet: #6f727d;
+  --orange: #f19a50;
+  --red: #a63c43;
+  --blue: #5796e6;
+  --purple: #a78be8;
+  --green: #77c9a2;
+  --user: #242832;
+  --writer: rgba(22,24,30,.94);
+  --radius: 20px;
+}
