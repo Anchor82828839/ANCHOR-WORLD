@@ -1,8 +1,9 @@
 // MASTER ANSWER LIST
 // Add each new answer file below. Every entry appears in the weekly question board.
-import highrank1 from "./highrank1.js";
-import codeList from "./code-list.js";
+import brokensoul from "./brokensoul.js";
+import DoseTofuHateVex from "./DoseTofuHateVex.js";
 import whatIsAnchor from "./what-is-anchor.js";
 import howToAsk from "./how-to-ask.js";
+import howToAsk from "./esakonumber.js";
 
-export const answers = [highrank1, codeList, whatIsAnchor, howToAsk];
+export const answers = [brokensoul, DoseTofuHateVex, whatIsAnchor, howToAsk, esako];
