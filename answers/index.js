@@ -4,6 +4,6 @@ import brokensoul from "./brokensoul.js";
 import DoseTofuHateVex from "./DoseTofuHateVex.js";
 import whatIsAnchor from "./what-is-anchor.js";
 import howToAsk from "./how-to-ask.js";
-import howToAsk from "./esakonumber.js";
+import esakonumber from "./esakonumber.js";
 
 export const answers = [brokensoul, DoseTofuHateVex, whatIsAnchor, howToAsk, esakonumber];
