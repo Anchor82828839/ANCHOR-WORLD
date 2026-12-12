@@ -6,4 +6,4 @@ import whatIsAnchor from "./what-is-anchor.js";
 import howToAsk from "./how-to-ask.js";
 import howToAsk from "./esakonumber.js";
 
-export const answers = [brokensoul, DoseTofuHateVex, whatIsAnchor, howToAsk, esako];
+export const answers = [brokensoul, DoseTofuHateVex, whatIsAnchor, howToAsk, esakonumber];
